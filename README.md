@@ -1,5 +1,7 @@
 # spec-rego: Rego in JavaScript, built to a design
 
+[![make.fun](https://make.fun/badge/desk-spec-rego-20261211.svg)](https://make.fun/bounty/desk-spec-rego-20261211) [![Rank](https://make.fun/badge/desk-spec-rego-20261211/Goodril/spec-rego/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261211) [![Reward](https://make.fun/badge/desk-spec-rego-20261211/Goodril/spec-rego/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261211)
+
 An open effort to write Rego, the policy language of the Open Policy Agent, again in plain JavaScript (ES modules for
 node 22, no dependencies, no I/O), one piece at a time, behaving exactly as OPA v1.23.0 does. The whole build follows
 one design, [DESIGN.md](DESIGN.md): its architecture and the contracts between modules come first, then the work cut
